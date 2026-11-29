@@ -4,7 +4,11 @@ const projects =
     {
         type: "Flappy bird Clone",
         title: "Flap-Flap (2026)",
-        image: "img/flapflapIcon.png",
+        image: 
+        [
+            "img/flapflapIcon.png"
+        ]
+        ,
         description: "Play as Flap Flap, that was send to an mental institution and has to escape to finally be free from this establishment.",
         details:
         [
@@ -30,7 +34,11 @@ const projects =
     {
         type: "1 Level Boss Rusher",
         title: "The Tartarus Loop (2026)",
-        image: "img/TTL.png",
+        image: 
+        [
+            "img/TTL.png"
+        ]
+        ,
         description: "Play as a copy of Theseus. Run around in a maze, having to defeat the very Minotaur in Tartarus after it perished by the hands of the original Theseus. Over and over again. The soul of the Minotaur can't rest. All it can do is chase the player and try to outsmart you.",
         details:
         [
@@ -85,7 +93,10 @@ const projects =
     {
         type: "Horror Comedy Game",
         title: "Let me In, Human! (2026)",
-        image: "img/LMIH.png",
+        image:
+        [
+             "img/LMIH.png"
+        ],
         description: "Play as one of the few humans that has to survive in an Robot Epidemic. You would have to see which person is human or robot. The only method of knowing is to talk with the individual. Good luck",
         details:
         [
@@ -108,7 +119,10 @@ const projects =
     {
         type: "2D Retro Endless Survival Game",
         title: "Untitled Vampire Game (2026)",
-        image: "img/uvg.png",
+        image: 
+        [
+            "img/uvg.png"
+        ],
         description: "You are a vampire lurking in the shadows of a dangerous village. To survive, you must hunt the villagers and drink their blood, but be careful. The guards are always watching.",
         details:
         [
@@ -153,6 +167,9 @@ const platform_icons =
 
 const modal = document.getElementById("project-modal");
 const modal_img = document.getElementById("modal-img");
+const gallery_prev = document.getElementById("gallery-prev");
+const gallery_next = document.getElementById("gallery-next");
+const gallery_counter = document.getElementById("gallery-counter");
 const modal_type = document.getElementById("modal-type");
 const modal_title = document.getElementById("modal-title");
 const modal_desc = document.getElementById("modal-desc");
@@ -162,6 +179,9 @@ const lightbox = document.getElementById("lightbox");
 const lightbox_img = document.getElementById("lightbox-img");
 const modal_tags = document.getElementById("modal-tags");
 const modal_links = document.getElementById("modal-links");
+
+let current_images = [];
+let current_image_index = 0;
 
 function GetPlatformIcon(url)
 {
@@ -191,13 +211,36 @@ function BuildShots(sources, alt)
     return row;
 }
 
+function ShowGalleryImage()
+{
+    if (!current_images.length) return;
+    modal_img.src = current_images[current_image_index];
+
+    gallery_counter.textContent = `${current_image_index + 1} / ${current_images.length}`;
+    const has_multiple_images = current_images.length > 1;
+
+    gallery_prev.hidden = !has_multiple_images;
+    gallery_next.hidden = !has_multiple_images;
+    gallery_counter.hidden = !has_multiple_images;
+}
+
+function ChangeGalleryImage(direction)
+{
+    if (current_images.length < 2) return;
+    current_image_index = (current_image_index + direction + current_images.length) % current_images.length;
+    ShowGalleryImage();
+}
+
 function OpenModal(id)
 {
     const project = projects[id];
     if (!project) return;
 
-    modal_img.src = project.image;
+    current_images = project.image;
+    current_image_index = 0;
     modal_img.alt = project.title;
+    ShowGalleryImage();
+
     modal_type.textContent = project.type;
     modal_title.textContent = project.title;
     modal_desc.textContent = project.description;
@@ -330,3 +373,5 @@ nav_links.querySelectorAll("a").forEach(link =>
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
+gallery_prev.addEventListener("click", () => ChangeGalleryImage(-1));
+gallery_next.addEventListener("click", () => ChangeGalleryImage(1));

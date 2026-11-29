@@ -204,14 +204,22 @@
                 <div class="modal" id="project-modal" aria-hidden="true">
                     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
                         <button class="modal-close" aria-label="Close">X</button>
-                        <div class="modal-image">
-                            <img id="modal-img" src="" alt="">
+                        <div class="modal-intro">
+                            <div class="modal-image">
+                                <img id="modal-img" src="" alt="">
+                                <button type="button" id="gallery-prev" class="gallery-button gallery-prev" aria-label="Previous image">&#10094;</button>
+                                <button type="button" id="gallery-next" class="gallery-button gallery-next" aria-label="Next image">&#10095;</button>
+                                <span id="gallery-counter" class="gallery-counter"></span>
+                            </div>
+                            <div class="modal-summary">
+                                <p class="project-type" id="modal-type"></p>
+                                <h3 id="modal-title"></h3>
+                                <p class="modal-description" id="modal-desc"></p>
+                                <div class="modal-links" id="modal-links"></div>
+                            </div>
                         </div>
+
                         <div class="modal-body">
-                            <p class="project-type" id="modal-type"></p>
-                            <h3 id="modal-title"></h3>
-                            <div class="modal-links" id="modal-links"></div>
-                            <p class="modal-description" id="modal-desc"></p>
                             <div id="modal-gallery"></div>
                             <div class="modal-details" id="modal-details"></div>
                             <div class="project-tags" id="modal-tags"></div>
