@@ -270,9 +270,17 @@ function CloseModal()
     document.body.style.overflow = "";
 }
 
-document.querySelectorAll(".project-link").forEach(button => 
+document.querySelectorAll(".project-card[data-project]").forEach(card =>
 {
-    button.addEventListener("click", () => OpenModal(button.dataset.project));
+    const openProject = () => OpenModal(card.dataset.project);
+    card.addEventListener("click", openProject);
+    card.addEventListener("keydown", evt =>
+    {
+        if (evt.key !== "Enter" && evt.key !== " ") return;
+
+        evt.preventDefault();
+        openProject();
+    });
 });
 
 document.querySelector(".modal-close").addEventListener("click", CloseModal);

@@ -270,6 +270,18 @@ button
     text-align: center;
 }
 
+.expertise-subheading 
+{
+    margin: 42px 0 0;
+    text-align: center;
+
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.2;
+
+    letter-spacing: normal;
+}
+
 .projects-header h4,
 .expertise-header h4,
 .contact-header h4 
@@ -300,10 +312,20 @@ button
 {
     display: flex;
     flex-direction: column;
+    
+    cursor: pointer;
+
     background: var(--background);
     border: 1px solid var(--border);
+
     overflow: hidden;
     transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.project-card:focus-visible
+{
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
 }
 
 .project-card:hover
