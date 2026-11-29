@@ -6,7 +6,10 @@ const projects =
         title: "Flap-Flap (2026)",
         image: 
         [
-            "img/flapflapIcon.png"
+            "img/flapflapIcon.png",
+            "img/flapflap1.png",
+            "img/flapflap2.png",
+            "ing/flapflap3.png"
         ]
         ,
         description: "Play as Flap Flap, that was send to an mental institution and has to escape to finally be free from this establishment.",
@@ -36,7 +39,9 @@ const projects =
         title: "The Tartarus Loop (2026)",
         image: 
         [
-            "img/TTL.png"
+            "img/TTL.png",
+            "img/TTL1.png",
+            "img/TTL2.png"
         ]
         ,
         description: "Play as a copy of Theseus. Run around in a maze, having to defeat the very Minotaur in Tartarus after it perished by the hands of the original Theseus. Over and over again. The soul of the Minotaur can't rest. All it can do is chase the player and try to outsmart you.",
@@ -95,7 +100,10 @@ const projects =
         title: "Let me In, Human! (2026)",
         image:
         [
-             "img/LMIH.png"
+            "img/LMIH.png",
+            "img/LMIH1.png",
+            "img/LMIH2.png",
+            "img/LMIH3.png"
         ],
         description: "Play as one of the few humans that has to survive in an Robot Epidemic. You would have to see which person is human or robot. The only method of knowing is to talk with the individual. Good luck",
         details:
