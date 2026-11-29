@@ -9,7 +9,7 @@ const projects =
             "img/flapflapIcon.png",
             "img/flapflap1.png",
             "img/flapflap2.png",
-            "ing/flapflap3.png"
+            "img/flapflap3.png"
         ]
         ,
         description: "Play as Flap Flap, that was send to an mental institution and has to escape to finally be free from this establishment.",
