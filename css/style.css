@@ -252,7 +252,8 @@ button
 
 .projects-header,
 .expertise-header,
-.contact-header
+.contact-header,
+.work-experience-header
 {
     min-height: 110px;
     padding: 34px 5%;
@@ -270,6 +271,118 @@ button
     text-align: center;
 }
 
+.timeline 
+{
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto 100px;
+}
+
+.timeline::before 
+{
+    content: "";
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+
+    background: var(--border);
+    transform: translateX(-50%);
+}
+
+.timeline-item 
+{
+    position: relative;
+
+    width: 50%;
+    padding: 20px 40px;
+}
+
+.timeline-item:nth-child(odd) 
+{
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item:nth-child(even) 
+{
+    left: 50%;
+    text-align: left;
+}
+
+.timeline-item::before 
+{
+    content: "";
+    position: absolute;
+
+    top: 30px;
+    width: 14px;
+    height: 14px;
+
+    background: var(--accent);
+    border: 4px solid var(--background);
+
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-item:nth-child(odd)::before 
+{
+    right: -9px;
+}
+
+.timeline-item:nth-child(even)::before 
+{
+    left: -9px;
+}
+
+.timeline-content 
+{
+    padding: 25px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.timeline-content img 
+{
+    max-width: 130px;
+    max-height: 80px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.timeline-date 
+{
+    color: var(--accent);
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.timeline-content h3 
+{
+    margin-bottom: 8px;
+}
+
+.timeline-content h5 
+{
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.timeline-content p 
+{
+    line-height: 1.7;
+}
+
+.timeline-content .button 
+{
+    display: inline-flex;
+    margin: 12px 5px 0;
+}
+
 .expertise-subheading 
 {
     margin: 42px 0 0;
@@ -284,6 +397,7 @@ button
 
 .projects-header h4,
 .expertise-header h4,
+.work-experience-header h4
 .contact-header h4 
 {
     margin: 0;
