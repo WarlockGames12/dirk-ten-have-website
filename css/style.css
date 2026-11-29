@@ -62,7 +62,7 @@ button
 
 .section 
 {
-    padding-block: 120px;
+    padding-block: 0px;
 }
 
 .eyebrow 
@@ -275,7 +275,8 @@ button
 {
     position: relative;
     max-width: 900px;
-    margin: 0 auto 100px;
+    margin: 0 auto;
+    padding-bottom: 100px;
 }
 
 .timeline::before 
@@ -288,7 +289,7 @@ button
     left: 50%;
     width: 2px;
 
-    background: var(--border);
+    background: linear-gradient(to bottom, var(--border) 85%, transparent);
     transform: translateX(-50%);
 }
 
@@ -400,7 +401,7 @@ button
 
 .projects-header h4,
 .expertise-header h4,
-.work-experience-header h4
+.work-experience-header h4,
 .contact-header h4 
 {
     margin: 0;
@@ -1027,7 +1028,7 @@ button
 .cv-area
 {
     text-align: center;
-    padding-bottom: 80px;
+    padding-bottom: 40px;
 }
 
 .cv-area a
