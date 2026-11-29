@@ -1146,4 +1146,26 @@ button
     {
         padding: 24px;
     }
+
+    .timeline::before 
+    {
+        left: 10px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(odd),
+    .timeline-item:nth-child(even) 
+    {
+        width: 100%;
+        left: 0;
+        padding: 15px 15px 15px 35px;
+        text-align: left;
+    }
+
+    .timeline-item:nth-child(odd)::before,
+    .timeline-item:nth-child(even)::before 
+    {
+        left: 1px;
+        right: auto;
+    }
 }
