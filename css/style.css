@@ -350,6 +350,9 @@ button
 {
     max-width: 130px;
     max-height: 80px;
+
+    border-radius: 10px;
+
     object-fit: contain;
     margin-bottom: 15px;
 }
