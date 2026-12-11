@@ -233,7 +233,7 @@ button
     margin: 12px auto 0;
     font-size: 0.95rem;
     line-height: 1.65;
-    color: var(--muted);
+    color: white;
 }
 
 .about-image 
@@ -499,6 +499,7 @@ button
 {
     display: flex;
     flex-wrap: wrap;
+    
     gap: 8px;
     margin-top: auto;
     padding-top: 18px;

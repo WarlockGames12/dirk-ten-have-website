@@ -41,7 +41,8 @@ const projects =
         [
             "img/TTL.png",
             "img/TTL1.png",
-            "img/TTL2.png"
+            "img/TTL2.png",
+            "img/TTL4.jpg"
         ]
         ,
         description: "Play as a copy of Theseus. Run around in a maze, having to defeat the very Minotaur in Tartarus after it perished by the hands of the original Theseus. Over and over again. The soul of the Minotaur can't rest. All it can do is chase the player and try to outsmart you.",
